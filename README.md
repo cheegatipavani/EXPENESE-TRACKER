@@ -1,11 +1,5 @@
 Expense Tracker
 
-Difficulty
-
-⭐⭐⭐ Medium
-
----
-
 Real-World Problem
 
 Have you ever wondered where your money goes every month?
@@ -349,11 +343,3 @@ Remember
 
 - One Dictionary = One Expense
 - List = Collection of Expenses
-
-This is one of the most important data structures used in real-world Python applications.
-
----
-
-Project Summary
-
-This Expense Tracker project helps users manage daily expenses using Python. It demonstrates how Lists and Dictionaries work together to store and manage data while practicing CRUD operations, loops, conditions, and calculations.
